@@ -1,0 +1,85 @@
+@keyframes colombia-colors {
+  0% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+}
+
+.co-main {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  padding-top: 10rem;
+  gap: 5rem;
+  align-items: center;
+  background-image: url("/img/co/background.png");
+  background-size: cover;
+  background-position: center;
+
+  h1 {
+    font-family: "Luckiest Guy", cursive;
+    font-size: 10rem;
+    color: #d63447;
+    background: linear-gradient(
+      90deg,
+      #f9d923,
+      /* Colombia yellow */ #1e3c78,
+      /* Colombia blue */ #e94444,
+      /* Colombia red */ #f9d923,
+      /* repeat yellow for loop */ #1e3c78 /* repeat blue */
+    );
+    background-size: 300% 300%;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    animation: colombia-colors 4s linear infinite;
+  }
+
+  .colombia {
+    gap: 2rem;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .co-card {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 3rem;
+    background-color: rgba(248, 243, 243, 0.7);
+    max-height: 400px;
+    width: 50%;
+    border-radius: 15px;
+    box-shadow: 0 4px 16px 0 rgba(60, 60, 60, 0.12),
+      0 1.5px 4px 0 rgba(60, 60, 60, 0.1);
+    font-size: 1rem;
+    position: fixed;
+    opacity: 0;
+    gap: 1rem;
+    box-shadow: 0 0 0 12px #fffbe6, 0 0 0 24px #f9e79f, 0 0 40px 32px #f7cac9;
+    p {
+      color: black;
+      font-size: 1.5rem;
+    }
+    img {
+      border-radius: 15px;
+    }
+  }
+  #co-1 {
+    opacity: 1;
+  }
+  .key-btn {
+    position: fixed;
+    z-index: 10;
+    background: none;
+    border: none;
+  }
+  :hover {
+    cursor: pointer;
+  }
+}

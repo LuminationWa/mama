@@ -1,0 +1,79 @@
+@keyframes egypt-colors {
+  0% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+}
+
+.eg-main {
+  min-height: 100vh;
+  padding: 3rem;
+  display: grid;
+  gap: 1rem;
+  grid-template-areas:
+    "a b c"
+    "d e f"
+    "g h i";
+  background-image: url("/img/egypt/background.png");
+  background-size: cover;
+  background-position: center;
+
+  h1 {
+    font-size: 10rem;
+    font-family: "Luckiest Guy", cursive;
+    background: linear-gradient(
+      90deg,
+      #e4c16f,
+      #b97a56,
+      #3b2e1e,
+      #e4c16f,
+      #3b9c9c
+    );
+    background-size: 300% 300%;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    animation: egypt-colors 4s linear infinite;
+    align-self: center;
+    grid-area: e;
+  }
+
+  #img-1 {
+    grid-area: d;
+  }
+  #img-2 {
+    grid-area: f;
+  }
+  #img-3 {
+    grid-area: h;
+  }
+  #text-1 {
+    grid-area: b;
+    justify-self: center;
+  }
+  #text-2 {
+    grid-area: g;
+  }
+  #text-3 {
+    grid-area: i;
+  }
+  .text-card {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 1rem 3rem;
+    width: 300px;
+    background-color: rgba(87, 84, 66, 0.5);
+    border-radius: 15px;
+    font-size: 1rem;
+    transition: all 0.3s ease;
+  }
+  .text-card:hover {
+        background-color: rgba(87, 84, 66, 1);
+  }
+}
